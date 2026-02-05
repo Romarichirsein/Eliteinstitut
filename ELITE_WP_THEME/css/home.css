@@ -1,0 +1,395 @@
+/* ===================================
+   Home Page Specific Styles
+   =================================== */
+
+/* Hero Section */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: calc(var(--navbar-height) + var(--spacing-2xl)) 0 var(--spacing-2xl);
+    background: linear-gradient(135deg, #FFFFFF 0%, var(--color-primary-lighter) 50%, #FFFFFF 100%);
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-3xl);
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: var(--text-5xl);
+    line-height: 1.1;
+    margin-bottom: var(--spacing-lg);
+}
+
+.hero-description {
+    font-size: var(--text-lg);
+    color: var(--color-gray-600);
+    line-height: 1.8;
+    margin-bottom: var(--spacing-xl);
+}
+
+.hero-actions {
+    display: flex;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.hero-image-wrapper {
+    position: relative;
+    border-radius: var(--radius-3xl);
+    overflow: hidden;
+}
+
+.hero-image-wrapper img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-3xl);
+}
+
+.hero-badge {
+    position: absolute;
+    background: var(--color-white);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-xl);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    animation: float 3s ease-in-out infinite;
+}
+
+.hero-badge.badge-1 {
+    top: 10%;
+    left: -10%;
+    animation-delay: 0s;
+}
+
+.hero-badge.badge-2 {
+    bottom: 15%;
+    right: -10%;
+    animation-delay: 1.5s;
+}
+
+.badge-icon {
+    font-size: var(--text-3xl);
+}
+
+.badge-title {
+    font-weight: 700;
+    color: var(--color-gray-900);
+    font-size: var(--text-base);
+}
+
+.badge-subtitle {
+    font-size: var(--text-sm);
+    color: var(--color-gray-600);
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Partners Section */
+.partners {
+    padding: var(--spacing-xl) 0;
+    background: var(--color-primary);
+}
+
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--spacing-xl);
+    align-items: center;
+}
+
+.partner-logo {
+    text-align: center;
+    opacity: 0.8;
+    transition: opacity var(--transition-fast);
+}
+
+.partner-logo:hover {
+    opacity: 1;
+}
+
+.partner-logo span {
+    color: var(--color-white) !important;
+    font-size: var(--text-lg);
+}
+
+/* Search Section */
+.search-section {
+    padding: var(--spacing-2xl) 0;
+}
+
+.search-box {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    gap: var(--spacing-sm);
+    background: var(--color-white);
+    padding: var(--spacing-xs);
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-lg);
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: var(--spacing-sm) var(--spacing-lg);
+    font-size: var(--text-base);
+    font-family: var(--font-primary);
+}
+
+/* Benefits Section */
+.benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-3xl);
+    align-items: center;
+}
+
+.benefits-image img {
+    width: 100%;
+    border-radius: var(--radius-3xl);
+    box-shadow: var(--shadow-xl);
+}
+
+.benefits-content h2 {
+    margin-bottom: var(--spacing-xl);
+}
+
+.benefits-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.benefit-item {
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: flex-start;
+}
+
+.benefit-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--color-primary-gradient);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.benefit-icon span {
+    color: var(--color-white);
+    font-weight: 700;
+    font-size: var(--text-xl);
+}
+
+.benefit-item h4 {
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-gray-900);
+}
+
+.benefit-item p {
+    color: var(--color-gray-600);
+    font-size: var(--text-sm);
+}
+
+/* Courses Grid */
+.section-header {
+    margin-bottom: var(--spacing-2xl);
+}
+
+.courses-grid {
+    margin-bottom: var(--spacing-xl);
+}
+
+/* Instructor Section */
+.instructor-section {
+    background: var(--color-primary-gradient);
+    color: var(--color-white);
+}
+
+.instructor-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-3xl);
+    align-items: center;
+}
+
+.instructor-text h2 {
+    color: var(--color-white);
+    margin-bottom: var(--spacing-xl);
+}
+
+.instructor-perks {
+    margin-bottom: var(--spacing-xl);
+}
+
+.instructor-perks h4 {
+    color: var(--color-white);
+    margin-bottom: var(--spacing-md);
+}
+
+.perks-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-sm);
+}
+
+.perks-list li {
+    color: var(--color-white);
+    font-size: var(--text-base);
+}
+
+.instructor-image {
+    text-align: center;
+}
+
+.instructor-image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 50%;
+    border: 10px solid rgba(255, 255, 255, 0.2);
+    box-shadow: var(--shadow-2xl);
+    margin: 0 auto;
+}
+
+/* Testimonials */
+.testimonials-grid {
+    gap: var(--spacing-xl);
+}
+
+.testimonial-card {
+    background: var(--color-white);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+}
+
+.testimonial-header {
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+}
+
+.testimonial-header img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.testimonial-header h5 {
+    margin-bottom: 0.25rem;
+    color: var(--color-gray-900);
+}
+
+.testimonial-header p {
+    font-size: var(--text-sm);
+    color: var(--color-gray-600);
+}
+
+.testimonial-text {
+    color: var(--color-gray-700);
+    line-height: 1.7;
+    font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+
+    .hero-content,
+    .benefits-grid,
+    .instructor-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image,
+    .instructor-image {
+        order: -1;
+    }
+
+    .partners-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero-badge.badge-1,
+    .hero-badge.badge-2 {
+        left: 0;
+        right: 0;
+        position: relative;
+        margin: var(--spacing-md) 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: auto;
+        padding: calc(var(--navbar-height) + var(--spacing-xl)) 0 var(--spacing-xl);
+    }
+
+    .hero-text h1 {
+        font-size: var(--text-4xl);
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+    .partners-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box .btn {
+        width: 100%;
+    }
+
+    .perks-list {
+        grid-template-columns: 1fr;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-text h1 {
+        font-size: var(--text-3xl);
+    }
+
+    .partners-grid {
+        grid-template-columns: 1fr;
+    }
+}

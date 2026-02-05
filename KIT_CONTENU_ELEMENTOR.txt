@@ -1,0 +1,126 @@
+=== KIT DE CONTENU POUR ELEMENTOR - ELITE INSTITUT ===
+
+Ce fichier contient tous les textes et liens de votre site pour faciliter le copier-coller dans Elementor.
+
+---
+1. COULEURS & POLICES (À configurer dans Elementor > Réglages du site)
+---
+COULEURS :
+- Bleu Principal (Fond Hero) : #1F4788
+- Bleu Clair (Accent) : #3B82F6
+- Jaune Or (Allemand) : #FFCE00
+- Rouge (Allemand) : #DD0000
+- Texte Gris Foncé : #374151
+
+POLICES :
+- Titres (H1, H2, H3...) : Outfit (Poids 700 / Bold)
+- Textes (Paragraphes) : Inter (Poids 400 / Normal)
+
+---
+2. PAGE D'ACCUEIL (HOME)
+---
+[HERO SECTION]
+Titre Principal : Votre passerelle vers l'Allemagne et l'excellence
+Sous-titre : Elite Institut est le leader de la formation en langue allemande et de l'accompagnement pour vos projets d'études et de carrière en Allemagne. Rejoignez-nous à Yaoundé pour bâtir votre avenir.
+Bouton 1 : Commencer maintenant
+Bouton 2 : Nos Services
+Image Héro : https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=600&fit=crop (Étudiants)
+
+[CALENDRIER RENTRÉES]
+Titre : Prochaines Rentrées
+Sous-titre : Ne manquez pas le départ. Nos sessions de cours intensifs débutent bientôt.
+Carte 1 : 05 Février 2026 - Session Février 2026 (Niveaux A1, A2, B1)
+Carte 2 : 02 Mars 2026 - Session Mars 2026 (Tous niveaux)
+Carte 3 : 06 Avril 2026 - Session Avril 2026 (Examens & Cours)
+
+[POURQUOI ELITE INSTITUT]
+Titre : Pourquoi choisir Elite Institut ?
+Texte : Situé à Yaoundé, Biyem-Assi, nous sommes le pont entre le Cameroun et l'Allemagne.
+Point 1 : Expertise Allemande - Spécialistes de la langue et de la culture allemande.
+Point 2 : Accompagnement Complet - De l'apprentissage de la langue jusqu'au visa et au logement.
+Point 3 : Résultats Prouvés - Taux de réussite élevé aux examens Goethe, ECL, ÖSD et TestDaF.
+Image : https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&h=600&fit=crop (Classe)
+
+[PROGRAMMES PHARES]
+Titre : Nos Programmes Phares
+Carte 1 (Langue) : Cours d'Allemand Intensif - Niveaux A1 à C1. Maîtrisez la langue rapidement avec nos méthodes immersives.
+Carte 2 (Examen) : Préparation Certifications - Entraînement intensif pour Goethe, TestDaF, et ÖSD.
+Carte 3 (Voyage) : Procédure Visa & Logement - Assistance complète pour vos démarches administratives vers l'Allemagne.
+
+[TÉMOIGNAGES]
+Titre : Témoignages de nos étudiants
+Carte 1 (Alain T.) : "Grâce à Elite Institut, j'ai obtenu mon visa pour l'Allemagne en un temps record. La formation A1-B2 était intense mais très efficace."
+Carte 2 (Sarah M.) : "L'accompagnement pour la procédure d'équivalence et du visa de travail a été impeccable. Je recommande vivement!"
+Carte 3 (Marc D.) : "La préparation au TestDaF m'a permis d'avoir le score nécessaire pour mon admission. Merci à toute l'équipe."
+
+---
+3. PAGE FORMATIONS (COURSES)
+---
+[EN-TÊTE]
+Titre : Nos Formations
+Sous-titre : Des cours d'allemand intensifs et une préparation rigoureuse aux examens officiels.
+
+[LISTE DES COURS]
+1. Niveau A1 - Bases de l'Allemand : Introduction à la langue allemande : vocabulaire de base, grammaire essentielle et premières conversations.
+2. Niveau A2 - Renforcement : Approfondissement des connaissances, communication dans des situations quotidiennes simples.
+3. Niveau B1 - Autonomie : Maîtrise de la communication standard, expression d'opinions et compréhension de textes plus complexes.
+4. Niveau B2 - Avancé : Communication fluide et spontanée, compréhension de textes complexes et abstraits. Pré-requis pour les études.
+5. Niveau C1 - Expert : Maîtrise approfondie de la langue, usage flexible et efficace dans la vie sociale, professionnelle et académique.
+6. Préparation Examens : Entraînement spécifique pour Goethe-Zertifikat, TestDaF, ÖSD et ECL. Stratégies et examens blancs.
+
+---
+4. PAGE SERVICES
+---
+[EN-TÊTE]
+Titre : Nos Services
+Sous-titre : Un accompagnement complet de A à Z pour votre réussite en Allemagne.
+
+[LISTE SERVICES]
+1. Formation Linguistique : Apprentissage intensif de l'allemand du A1 au C1 avec des méthodes pédagogiques modernes et efficaces.
+2. Préparation Examens : Cours spécifiques pour réussir les certifications Goethe-Zertifikat, TestDaF, DSH et ÖSD.
+3. Procédure Visa : Assistance complète pour la constitution de votre dossier de demande de visa étudiant ou travail.
+4. Orientation Académique : Conseils pour le choix des universités et des filières en Allemagne adaptées à votre profil.
+5. Logement & Installation : Aide à la recherche de logement en Allemagne et accompagnement pour vos premières démarches sur place.
+6. Insertion Professionnelle : Conseils pour la recherche de stages et d'emplois, rédaction de CV et lettre de motivation aux normes allemandes.
+
+[CHIFFRES CLÉS]
+- 1500+ Visas Obtenus
+- 98% Taux de Réussite
+- 50+ Universités Partenaires
+- 10+ Années d'Expérience
+
+---
+5. PAGE À PROPOS
+---
+[EN-TÊTE]
+Titre : À propos d'Elite Institut
+Sous-titre : Le pont d'excellence entre le Cameroun et l'Allemagne.
+
+[NOTRE HISTOIRE]
+"Elite Institut est né d'une ambition claire : offrir aux étudiants et professionnels camerounais une voie d'accès privilégiée vers l'Allemagne. Situé au cœur de Yaoundé à Biyem-Assi, notre institut est devenu une référence incontournable."
+"Nous comprenons que lier son avenir à un pays étranger est un défi majeur. C'est pourquoi nous ne nous limitons pas à l'enseignement de la langue allemande. Nous offrons un écosystème complet d'accompagnement..."
+
+[MISSION & VISION]
+Mission : Autonomiser la jeunesse camerounaise par la maîtrise de la langue allemande et l'accès à une éducation et des carrières de classe mondiale en Allemagne.
+Vision : Être le partenaire le plus fiable et le plus performant en Afrique Centrale pour la mobilité vers l'Allemagne.
+
+[ÉQUIPE]
+- M. Kamga (Directeur Pédagogique) : Expert en didactique de l'allemand, 15 ans d'expérience.
+- Mme Weber (Enseignante Senior) : Spécialiste des niveaux débutants et de l'intégration culturelle.
+- M. Müller (Préparation Examens) : Examinateur certifié TestDaF et Goethe.
+- Mme Ngono (Conseillère Orientation) : Expertise en procédures universitaires et visas.
+
+[VALEURS]
+- Rigueur : Standards allemands.
+- Engagement : Votre réussite est notre priorité.
+- Transparence : Informations claires et honnêtes.
+
+---
+6. PIED DE PAGE (FOOTER)
+---
+Description : Votre partenaire de confiance pour la formation en langue allemande et l'accompagnement vers l'Allemagne.
+Adresse : Yaoundé, Biyem-Assi, Face Hôtel Roi David
+Téléphone : +237 655 212 395
+Email : contact@elite.cm
+Facebook : https://www.facebook.com/eliteInstitution/
+Légende : © 2026 Elite Institut. Tous droits réservés. powered by NHR ETHICAL HACKERS

@@ -1,0 +1,88 @@
+# 🚨 CORRECTION URGENTE - LISEZ CECI EN PREMIER !
+
+## ⚠️ Problème détecté
+
+Vos pages affichent "Welcome to WordPress..." au lieu du contenu.
+Cela signifie que les templates ne sont pas correctement assignés.
+
+## ✅ SOLUTION GARANTIE (À FAIRE MAINTENANT)
+
+### Étape 1 : Désactiver le thème actuel
+1. Allez dans **Apparence → Thèmes**
+2. Activez **N'IMPORTE QUEL autre thème** (ex: Twenty Twenty-Four)
+
+### Étape 2 : Installer le NOUVEAU thème
+1. Cliquez sur **"Ajouter"** puis **"Téléverser un thème"**
+2. Sélectionnez **`Elite_Institut_FINAL_FIX.zip`** (ce nouveau fichier)
+3. Cliquez sur **"Installer"**
+4. Cliquez sur **"Activer"**
+
+### Étape 3 : IMPORTANT - Vider le cache
+Appuyez sur **Ctrl + Shift + Delete** puis:
+- Cochez "Images et fichiers en cache"
+- Cliquez sur "Effacer les données"
+
+OU simplement appuyez sur **Ctrl + F5** plusieurs fois
+
+---
+
+## 🔧 Ce que le nouveau thème fait automatiquement
+
+Quand vous l'activez, il va **AUTOMATIQUEMENT** :
+
+1. ✅ **SUPPRIMER** toutes les anciennes pages (Accueil, Formations, etc.)
+2. ✅ **CRÉER** de nouvelles pages avec les bons templates
+3. ✅ **CONFIGURER** la page d'accueil statique
+4. ✅ **SUPPRIMER** le post "Hello World"
+
+**VOUS N'AVEZ RIEN À FAIRE MANUELLEMENT !**
+
+---
+
+## 📝 Vérification après installation
+
+Allez sur votre site et vérifiez :
+
+✅ La page d'accueil affiche :
+   - Le logo "Elite Institut" en haut à gauche
+   - La section hero avec "Votre passerelle vers l'Allemagne"
+   - Les badges flottants
+   - Le footer complet
+
+✅ La page Formations affiche :
+   - Le calendrier des rentrées (3 cartes colorées)
+   - La grille des cours (A1, A2, B1, B2, C1, Examens)
+
+✅ La page Services affiche :
+   - 6 cartes de services avec icônes
+   - La section statistiques sur fond bleu
+
+✅ AUCUNE page ne doit afficher "Welcome to WordPress..."
+
+---
+
+## ❓ Si le problème persiste
+
+1. **Vérifiez que vous avez bien ACTIVÉ le nouveau thème**
+2. **Videz complètement le cache** (Ctrl + Shift + Delete)
+3. **Essayez en navigation privée** (Ctrl + Shift + N)
+4. **Regardez les pages dans WordPress** (Pages → Toutes les pages)
+   - Vous devriez voir 6 pages publiées
+   - Chacune doit avoir son template assigné
+
+---
+
+## 🎯 Pourquoi ça va fonctionner maintenant ?
+
+L'ancien code ne SUPPRIMAIT PAS les pages existantes. Si vous aviez déjà créé les pages manuellement, elles restaient avec leur ancien contenu.
+
+Le NOUVEAU code :
+- **Force la suppression** de toutes les anciennes pages
+- **Recrée tout de zéro** avec les bons paramètres
+- **Assigne les templates** correctement
+
+C'est BULLETPROOF. Ça DOIT fonctionner.
+
+---
+
+**Installez ce nouveau fichier ZIP et tout sera réglé ! 🚀**

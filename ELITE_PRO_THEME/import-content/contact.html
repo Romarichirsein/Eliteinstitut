@@ -1,0 +1,96 @@
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <h1>Contact & Inscriptions</h1>
+        <p>Passez nous voir à l'institut ou inscrivez-vous en ligne.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="contact-grid">
+            <!-- Formulaire -->
+            <div class="contact-form-wrapper glow-card slide-right">
+                <h2>Formulaire de Pré-inscription</h2>
+                <p style="margin-bottom: 20px; color: #666;">Remplissez ce formulaire pour envoyer
+                    votre demande directement via WhatsApp.</p>
+
+                <!-- ADS Style -->
+                <div class="ads-container">
+                    <div class="ads-inner">
+                        <h2 class="ads-title">Pré-inscription — Elite Institut 🇩🇪</h2>
+                        <form id="adsForm">
+                            <label class="ads-label">Nom</label>
+                            <input type="text" class="ads-input" name="Nom" placeholder="Ex : MOUKAM" required>
+
+                            <label class="ads-label">Prénom</label>
+                            <input type="text" class="ads-input" name="Prenom" placeholder="Ex : Daniel" required>
+
+                            <label class="ads-label">Téléphone</label>
+                            <input type="tel" class="ads-input" name="Telephone" placeholder="Ex : +237 655..."
+                                required>
+
+                            <label class="ads-label">Niveau en Allemand</label>
+                            <select class="ads-select" name="Niveau" required>
+                                <option value="" disabled selected> -- Choisir le niveau --</option>
+                                <option value="A1">A1 — Débutant</option>
+                                <option value="A2">A2 — Élémentaire</option>
+                                <option value="B1">B1 — Intermédiaire</option>
+                                <option value="B2">B2 — Intermédiaire avancé</option>
+                                <option value="C1">C1 — Autonome</option>
+                                <option value="Visa">Assistance Visa</option>
+                            </select>
+
+                            <label class="ads-label">Date du RDV</label>
+                            <input type="date" class="ads-input" name="Date_RDV" required>
+
+                            <button type="button" class="ads-btn" onclick="sendADSWhatsApp()">Envoyer</button>
+                        </form>
+                    </div>
+                </div>
+
+                <script>
+                    function sendADSWhatsApp() {
+                        const form = document.getElementById('adsForm');
+                        const data = new FormData(form);
+                        let message = "Bonjour Elite Institut, je souhaite me pré-inscrire :\n";
+
+                        const fields = ['Nom', 'Prenom', 'Telephone', 'Niveau', 'Date_RDV'];
+                        fields.forEach(f => {
+                            message += `- ${f}: ${data.get(f) || ''}\n`;
+                        });
+
+                        const phone = "237655212395";
+                        window.open(`https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`, "_blank");
+                    }
+                </script>
+            </div>
+
+            <!-- Info Contact -->
+            <div class="contact-info slide-left">
+                <h2>Nos Coordonnées</h2>
+                <div class="contact-info-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <h4>Adresse</h4>
+                        <p>Biyem-Assi, Yaoundé<br>Face Hôtel Roi David</p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-icon">📞</div>
+                    <div>
+                        <h4>Téléphone</h4>
+                        <p>+237 655 212 395</p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-icon">📧</div>
+                    <div>
+                        <h4>Email</h4>
+                        <p>contact@elite-institut.cm</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
