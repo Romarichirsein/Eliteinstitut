@@ -631,22 +631,44 @@ h6 {
         display: flex;
     }
 
-    .nav-menu.mobile-active {
+    .nav-menu {
         position: fixed;
         top: var(--navbar-height);
-        left: 0;
-        right: 0;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - var(--navbar-height));
         background: var(--color-white);
         flex-direction: column;
-        padding: var(--spacing-lg);
-        box-shadow: var(--shadow-lg);
+        padding: var(--spacing-xl);
+        transition: left 0.3s ease-in-out;
+        z-index: 999;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        overflow-y: auto;
     }
 
-    .nav-menu.mobile-active .nav-links,
-    .nav-menu.mobile-active .nav-actions {
+    .nav-menu.mobile-active {
+        left: 0;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: var(--spacing-lg);
+    }
+
+    .nav-link {
+        font-size: var(--text-xl);
+    }
+
+    .nav-actions {
         display: flex;
         flex-direction: column;
         width: 100%;
+        margin-top: var(--spacing-xl);
     }
 
     .grid-2,
